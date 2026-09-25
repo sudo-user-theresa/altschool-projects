@@ -1,1 +1,5 @@
-# A documentation of my Cloud Engineering journey at AltSchool Africa.
+# My Cloud Engineering journey.
+
+Welcome to my cloud engineering log! This repository tracks my weekly learning, projects, hands-on lab experiments, and certification progress.
+
+##  
