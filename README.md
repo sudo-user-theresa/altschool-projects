@@ -1,2 +1,1 @@
-# Altschool-cloud-exercises
-My Cloud Engineering exercises and learning journey at AltSchool Africa.
+# A documentation of my Cloud Engineering journey at AltSchool Africa.
