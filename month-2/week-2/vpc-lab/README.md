@@ -324,12 +324,6 @@ To avoid unexpected charges, delete resources in this order:
 
 A VPC, subnets, route tables and an Internet Gateway are free, but NAT gateways and public IPv4 addresses are billed.
 
-## Next steps
-
-- Add a **NAT Gateway** in the public subnet and route the private subnet through it, then re-run the ping test. It should now succeed outbound while the server stays unreachable inbound.
-- Add a second Availability Zone with another public/private pair for resilience.
-- Compare **security groups with NACLs** and practice using both.
-
 ## Repository layout
 
 ```text
