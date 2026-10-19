@@ -100,6 +100,8 @@ Go to **Subnets** and choose **Create subnet**. Create two subnets in `my-first-
 | Availability Zone | Europe (Stockholm) / eun1-az1 (eu-north-1a) |
 | IPv4 subnet CIDR block | 10.0.0.0/24 |
 
+![Create public subnet](images/02-create-public-subnet.png)
+
 **Private subnet**
 
 | Setting | Value |
@@ -110,7 +112,7 @@ Go to **Subnets** and choose **Create subnet**. Create two subnets in `my-first-
 
 Always choose the Availability Zone explicitly (see [Errors](#errors-encountered-and-fixes)).
 
-![Create subnets](images/02-create-subnets.png)
+![Create private subnet](images/02-create-private-subnet.png)
 
 ### Step 3: Create and attach an Internet Gateway
 
