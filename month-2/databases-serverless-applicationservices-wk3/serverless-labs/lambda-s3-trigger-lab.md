@@ -144,8 +144,6 @@ When creating the execution role, I attached `AmazonS3FilesReadOnlyAccess` becau
 
 ## Screenshots
 
-Add screenshots to a `/screenshots` folder and link them here (blur your AWS account ID first):
-
 ![Lambda function with S3 trigger](screenshots/lambda-s3-trigger.png)
 
 ![CloudWatch error log](screenshots/log-error.png)
