@@ -35,42 +35,7 @@ The pipeline meets four requirements:
 
 ## Architecture
 
-```
-                         Internet
-                            |
-                     [Internet Gateway]
-                            |
-   +------------------ VPC 10.0.0.0/16 ---------------------------+
-   |                                                               |
-   |   Public subnet                  Private subnet               |
-   |   +-----------------+  SSH(22)   +----------------------+     |
-   |   | Bastion host    | ---------> | App server           |     |
-   |   | (SSH from my IP)|            | no public IP         |     |
-   |   +-----------------+            | data-generator (systemd)   |
-   |                                  | backup.sh (cron)     |     |
-   |                                  | IAM role: PutObject  |     |
-   |                                  +----------+-----------+     |
-   |                                             | HTTPS           |
-   |                                   [S3 Gateway Endpoint]       |
-   +---------------------------------------------+-----------------+
-                                                 |
-                                       +---------v----------+
-                                       | S3 bucket          |
-                                       | sem1-exam-project- |
-                                       | bucket (private)   |
-                                       | backups/           |
-                                       +---------+----------+
-                                                 | ObjectCreated:Put
-                                                 | prefix: backups/
-                                       +---------v----------+
-                                       | Lambda (Python)    |
-                                       +---------+----------+
-                                                 | PutItem
-                                       +---------v----------+
-                                       | DynamoDB           |
-                                       | table: backup-log  |
-                                       +--------------------+
-```
+![Architecture diagram](docs/images/architecture.png)
 
 > Replace this diagram with a screenshot of your VPC resource map if you prefer: `![VPC resource map](docs/images/vpc-resource-map.png)`
 
